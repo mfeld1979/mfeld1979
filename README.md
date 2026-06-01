@@ -13,6 +13,8 @@ them. What you'll find here are patterns from real projects: ideas, made runnabl
 - **[identity-guard](https://github.com/mfeld1979/identity-guard)** — a pattern that
   lets an LLM fill content while making it structurally impossible to change
   *who you are* or *how you speak*.
+- **[learning-loop](https://github.com/mfeld1979/learning-loop)** — a classifier that
+  learns your style from your own corrections. No fine-tuning, zero dependencies.
 
 ### 🧭 More
 - 🌐 [margenfeld.com](https://margenfeld.com)
