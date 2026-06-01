@@ -9,12 +9,13 @@ human, and where do we let the machines in?*
 I'm not a developer. I think in concepts and stance — and I use AI to build
 them. What you'll find here are patterns from real projects: ideas, made runnable.
 
-### 🔭 Currently
-- **[identity-guard](https://github.com/mfeld1979/identity-guard)** — a pattern that
-  lets an LLM fill content while making it structurally impossible to change
-  *who you are* or *how you speak*.
-- **[learning-loop](https://github.com/mfeld1979/learning-loop)** — a classifier that
-  learns your style from your own corrections. No fine-tuning, zero dependencies.
+### 🔭 Currently — a small trilogy on keeping the human in charge
+- **[identity-guard](https://github.com/mfeld1979/identity-guard)** — the machine may
+  not change *who you are* or *how you speak* (structurally, not by prompt).
+- **[learning-loop](https://github.com/mfeld1979/learning-loop)** — the machine *learns*
+  your style from your own corrections. No fine-tuning, zero dependencies.
+- **[sandbox-agent](https://github.com/mfeld1979/sandbox-agent)** — the machine *acts* in
+  a sandbox it can't escape; only you publish. Lint-gated, human-only commit.
 
 ### 🧭 More
 - 🌐 [margenfeld.com](https://margenfeld.com)
