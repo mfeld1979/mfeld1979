@@ -9,7 +9,15 @@ human, and where do we let the machines in?*
 I'm not a developer. I think in concepts and stance — and I use AI to build
 them. What you'll find here are patterns from real projects: ideas, made runnable.
 
-### 🔭 Currently — a small trilogy on keeping the human in charge
+### 🔭 Currently
+
+**[sensorium](https://github.com/mfeld1979/sensorium)** — a universal local
+document parser: any format → one intermediate representation → markdown, typed
+entities, catalog, knowledge-graph nodes, RAG. It *checks its own work* by
+re-rendering the parse and pixel-diffing the original — a labels-free read on how
+machine-legible a document really is.
+
+…and a small trilogy on keeping the human in charge:
 - **[identity-guard](https://github.com/mfeld1979/identity-guard)** — the machine may
   not change *who you are* or *how you speak* (structurally, not by prompt).
 - **[learning-loop](https://github.com/mfeld1979/learning-loop)** — the machine *learns*
