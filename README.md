@@ -17,13 +17,15 @@ entities, catalog, knowledge-graph nodes, RAG. It *checks its own work* by
 re-rendering the parse and pixel-diffing the original — a labels-free read on how
 machine-legible a document really is.
 
-…and a small trilogy on keeping the human in charge:
+…and a small set on keeping the human in charge:
 - **[identity-guard](https://github.com/mfeld1979/identity-guard)** — the machine may
   not change *who you are* or *how you speak* (structurally, not by prompt).
 - **[learning-loop](https://github.com/mfeld1979/learning-loop)** — the machine *learns*
   your style from your own corrections. No fine-tuning, zero dependencies.
 - **[sandbox-agent](https://github.com/mfeld1979/sandbox-agent)** — the machine *acts* in
   a sandbox it can't escape; only you publish. Lint-gated, human-only commit.
+- **[style-cards](https://github.com/mfeld1979/style-cards)** — keep *how you look*
+  invariant: a visual style as a guard-railed, lintable prompt contract.
 
 ### 🧭 More
 - 🌐 [margenfeld.com](https://margenfeld.com)
