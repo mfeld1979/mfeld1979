@@ -26,6 +26,9 @@ machine-legible a document really is.
   a sandbox it can't escape; only you publish. Lint-gated, human-only commit.
 - **[style-cards](https://github.com/mfeld1979/style-cards)** — keep *how you look*
   invariant: a visual style as a guard-railed, lintable prompt contract.
+- **[voice-anchor](https://github.com/mfeld1979/voice-anchor)** — the machine *hears* you:
+  every spoken comment is welded to the exact passage it's about, and survives later edits —
+  transcribed and filed, never written into the document.
 
 ### 🧭 More
 - 🌐 [margenfeld.com](https://margenfeld.com)
