@@ -29,6 +29,9 @@ machine-legible a document really is.
 - **[voice-anchor](https://github.com/mfeld1979/voice-anchor)** — the machine *hears* you:
   every spoken comment is welded to the exact passage it's about, and survives later edits —
   transcribed and filed, never written into the document.
+- **[statecast](https://github.com/mfeld1979/statecast)** — the machine *photographs*
+  every state of an interface; you direct the film. Pointer, camera and typing are set on a
+  timeline afterwards and rendered to MP4 or a click-through slide deck. No screen recording.
 
 ### 🧭 More
 - 🌐 [margenfeld.com](https://margenfeld.com)
